@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سنبلة – نظام الإدارة المركزية</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div class="app">
+  <aside id="side">
+    <div class="brand"><span class="logo">س</span><div><b>سنبلة</b><small>الإدارة المركزية</small></div></div>
+    <nav id="nav"></nav>
+    <div class="me" id="me"></div>
+  </aside>
+  <div class="scrim" id="scrim" data-act="menu"></div>
+  <main>
+    <header class="top">
+      <button class="icon only-m" data-act="menu" aria-label="القائمة">☰</button>
+      <div class="search"><input id="q" type="search" placeholder="بحث في الصفحة…" aria-label="بحث"></div>
+      <label class="role">الدخول كـ
+        <select id="who" aria-label="المستخدم الحالي"></select>
+      </label>
+      <button class="icon bell" data-act="notes" aria-label="الإشعارات">🔔<i id="nc"></i></button>
+    </header>
+    <section id="view"></section>
+  </main>
+</div>
+<dialog id="dlg"><form method="dialog" id="dlgf"></form></dialog>
+<div id="toast"></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

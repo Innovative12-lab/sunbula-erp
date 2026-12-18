@@ -1,0 +1,10 @@
+._*
+.DS_Store
+.env
+*.env
+backups/
+private/.env
+private/storage/
+*-backup-*.json
+node_modules/
+vendor/
